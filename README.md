@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Abhishek 👋
 
-<!--
-**data-with-abhishek/data-with-abhishek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Finance Operations @ Accenture  
+📊 Aspiring Data Analyst  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Working in Record to Report (R2R) at Accenture  
+- Transitioning into Data Analytics  
+- Passionate about turning data into actionable insights  
+
+---
+
+## 🔧 Skills
+- SQL (Joins, CTEs, Window Functions, Aggregations)
+- Excel (Advanced: Pivot Tables, VLOOKUP/XLOOKUP, INDEX-MATCH, Macros)  
+- Power BI  
+- Python (Learning)  
+
+---
+
+## 📁 Projects
+- SQL Superstore Sales Analysis (Coming Soon)
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/abhishek-kumar-19b361313
