@@ -21,7 +21,7 @@
 ---
 
 ## 📁 Projects
-- SQL Superstore Sales Analysis (Coming Soon)
+- [SQL Superstore Sales Analysis](https://github.com/data-with-abhishek/sql-superstore-analysis)
 
 ---
 
