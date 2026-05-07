@@ -22,6 +22,7 @@
 
 ## 📁 Projects
 - [SQL Superstore Sales Analysis](https://github.com/data-with-abhishek/sql-superstore-analysis)
+- - [Chocolate Sales Analytics](https://github.com/data-with-abhishek/Chocolate-Sales-Analytics)
 
 ---
 
